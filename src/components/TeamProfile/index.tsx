@@ -27,7 +27,7 @@ export default function TeamProfile() {
           {
             name: "Lawrence Aderemi",
             description: "Board Member",
-            imageUrl: "https://8aqkfzpsopxwkjhh.public.blob.vercel-storage.com/lawrence.jpeg",
+            imageUrl: "https://8aqkfzpsopxwkjhh.public.blob.vercel-storage.com/laurence-board-photo-uasdbKZ92MNTI5Fp78mk41dMroLBmZ.jpeg",
             twitter: "https://x.com/laurenceaderemi",
             linkedin: "https://www.linkedin.com/in/laurenceaderemi",
           },
